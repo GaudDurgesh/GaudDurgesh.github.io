@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>StreamJS Password Reset</title>
+  <script>
+    // Read userId and secret from URL params
+    const params = new URLSearchParams(window.location.search);
+    const userId = params.get('userId');
+    const secret = params.get('secret');
+
+    if (userId && secret) {
+      // Redirect to app using custom scheme
+      window.location.href = 
+        'mobilemovieapp://reset-password?userId=' + userId + '&secret=' + secret;
+    }
+  </script>
+</head>
+<body>
+  <p style="font-family:sans-serif;text-align:center;margin-top:40px;">
+    Redirecting to StreamJS app...
+  </p>
+</body>
+</html>
